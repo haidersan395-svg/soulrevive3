@@ -1,0 +1,15 @@
+name: SoulRevive
+version: 1.0.0
+main: com.example.soulrevive.SoulRevive
+api-version: '1.21'
+author: _Nitozs0
+description: Soul revival plugin by _Nitozs0
+commands:
+  soul:
+    description: Reset soul death counts
+    usage: /soul reset <player|@a>
+    permission: soulrevive.admin
+permissions:
+  soulrevive.admin:
+    description: Allows resetting soul death counts
+    default: op
